@@ -25,7 +25,7 @@ db_engine_version = "15"
 
 db_engine_pggroup = "15"
 
-db_username = "reyaz"
+db_username = "Gouse"
 db_password = "Root123456"
 
 allocated_storage = 20
